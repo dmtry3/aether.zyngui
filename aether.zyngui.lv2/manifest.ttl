@@ -1,0 +1,10 @@
+@prefix ui:     <http://lv2plug.in/ns/extensions/ui#> .
+@prefix zyngui: <http://zynthian.org/ns/lv2/zyngui#> .
+
+<http://github.com/Dougal-s/Aether> ui:ui <http://zynthian.org/plugins/zyngui/user/aether#aether> .
+
+<http://zynthian.org/plugins/zyngui/user/aether#aether>
+	a zyngui:widget ;
+	ui:binary <zynthian_widget_aether.py> ;
+	zyngui:apiVersion 1 ;
+	zyngui:help <zynthian_widget_aether.html> .
